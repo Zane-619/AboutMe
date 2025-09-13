@@ -1,0 +1,199 @@
+/* ========================
+   Variables
+======================== */
+:root {
+  --font-main: Arial, Helvetica, sans-serif;
+  --color-bg: #f8f9fa;
+  --color-primary: #2c3e50;
+  --color-secondary: #3498db;
+  --color-card-bg: #fff;
+  --color-text: #333;
+}
+
+/* ========================
+   Reset & Base
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-secondary);
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* ========================
+   Header
+======================== */
+header {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ========================
+   About Section
+======================== */
+.about-section {
+  padding: 3rem 0;
+  background: #ecf0f1;
+}
+
+.about-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.profile-pic {
+  width: 120px;   /* smaller size */
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-text {
+  max-width: 600px;
+  text-align: center;
+}
+
+.about-text h2 {
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .about-flex {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .profile-pic {
+    width: 150px;   /* slightly bigger on desktop */
+  }
+
+  .about-text {
+    text-align: left;
+  }
+}
+
+/* ========================
+   Projects Section
+======================== */
+.projects-section {
+  padding: 3rem 0;
+}
+
+.projects-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.project-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.project-card {
+  background: var(--color-card-bg);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: var(--color-secondary);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
+
+/* ========================
+   Footer
+======================== */
+footer {
+  background: var(--color-primary);
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: var(--color-secondary);
+}
